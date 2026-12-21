@@ -24,6 +24,16 @@ Text(
     package: 'feech_font_hybm',
   ),
 )
+```
+
+```dart
+Text(
+  '你好，世界',
+  style: const TextStyle(
+    fontFamily: 'packages/feech_font_hybm/BlackMyth',
+  ),
+)
+```
 
 ## Additional information
 
